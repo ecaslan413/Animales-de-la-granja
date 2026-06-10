@@ -1,0 +1,2053 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE ode SYSTEM "content.dtd">
+<ode xmlns="http://www.intef.es/xsd/ode" version="2.0">
+<userPreferences>
+  <userPreference>
+    <key>theme</key>
+    <value>flux</value>
+  </userPreference>
+</userPreferences>
+<odeResources>
+  <odeResource>
+    <key>odeId</key>
+    <value>20260610190406GJIZ07</value>
+  </odeResource>
+  <odeResource>
+    <key>odeVersionId</key>
+    <value>20260610190406X3MNK5</value>
+  </odeResource>
+  <odeResource>
+    <key>exe_version</key>
+    <value>4.0.0</value>
+  </odeResource>
+</odeResources>
+<odeProperties>
+  <odeProperty>
+    <key>pp_title</key>
+    <value>Los animales de la granja</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_author</key>
+    <value>María del Pilar Sánchez Fernández</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_description</key>
+    <value>5 años Educación Infantil
+Área principal: Descubrimiento y exploración del entorno.
+Metodologías activas y aprendizaje cooperativo
+Integración responsable de la tecnología</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_lang</key>
+    <value>es</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_license</key>
+    <value>creative commons: attribution - share alike 4.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_licenseUrl</key>
+    <value>https://creativecommons.org/licenses/by-sa/4.0/</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_theme</key>
+    <value>flux</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_exelearning_version</key>
+    <value>v4.0.0</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_modified</key>
+    <value>1781111044265</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addExeLink</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addPagination</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addSearchBox</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addAccessibilityToolbar</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_addMathJax</key>
+    <value>false</value>
+  </odeProperty>
+  <odeProperty>
+    <key>exportSource</key>
+    <value>true</value>
+  </odeProperty>
+  <odeProperty>
+    <key>pp_globalFont</key>
+    <value>default</value>
+  </odeProperty>
+</odeProperties>
+<odeNavStructures>
+<odeNavStructure>
+  <odePageId>page-mq8bj1bd-a6f5twcdy</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>INICIO</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>INICIO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Página nueva</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>INICIO</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq8bj1bd-a6f5twcdy</odePageId>
+      <odeBlockId>block-1779209486383-mn3pf0nyk</odeBlockId>
+      <blockName>PORTADA</blockName>
+      <iconName>start</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq8bj1bd-a6f5twcdy</odePageId>
+          <odeBlockId>block-1779209486383-mn3pf0nyk</odeBlockId>
+          <odeIdeviceId>idevice-1779209486382-1jt8m4xim</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p style="text-align: center;"><span style="font-size: 18pt; font-family: georgia, palatino, serif; color: #e03e2d;"><strong>LOS ANIMALES DE LA GRANJE</strong></span></p>
+<p><em>5 años de Educación Infantil</em></p>
+<p><b><i>Descubrimiento y exploración del entorno</i></b></p>
+<p style="padding-left: 40px;"><br /><span style="background-color: #fbeeb8;">¿Preparados para convertirnos en exploradores?</span><br />A lo largo de este proyecto resolveremos retos, trabajaremos en equipo y aprenderemos a utilizar la tecnología de forma segura y responsable mientras superamos diferentes misiones de la granja.</p>
+<p> <br />Maestra</p>
+<p>María del Pilar Sánchez Fernández</p>
+<p><img src="{{context_path}}/content/resources/Gemini_Generated_Image_skm4g5skm4g5skm4.png" width="1408" height="768" alt="" /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779209486382-1jt8m4xim","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p style=\"text-align: center;\"><span style=\"font-size: 18pt; font-family: georgia, palatino, serif; color: #e03e2d;\"><strong>LOS ANIMALES DE LA GRANJE</strong></span></p>\n<p><em>5 años de Educación Infantil</em></p>\n<p><b><i>Descubrimiento y exploración del entorno</i></b></p>\n<p style=\"padding-left: 40px;\"><br /><span style=\"background-color: #fbeeb8;\">¿Preparados para convertirnos en exploradores?</span><br />A lo largo de este proyecto resolveremos retos, trabajaremos en equipo y aprenderemos a utilizar la tecnología de forma segura y responsable mientras superamos diferentes misiones de la granja.</p>\n<p> <br />Maestra</p>\n<p>María del Pilar Sánchez Fernández</p>\n<p><img src=\"{{context_path}}/content/resources/Gemini_Generated_Image_skm4g5skm4g5skm4.png\" width=\"1408\" height=\"768\" alt=\"\" /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq8bj1bg-l28scts3d</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRESENTACIÓN DEL PROYECTO</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRESENTACIÓN DEL PROYECTO</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq8bj1bg-l28scts3d</odePageId>
+      <odeBlockId>block-1779210102382-veoh0gyp8</odeBlockId>
+      <blockName>PROYECTO</blockName>
+      <iconName>play</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq8bj1bg-l28scts3d</odePageId>
+          <odeBlockId>block-1779210102382-veoh0gyp8</odeBlockId>
+          <odeIdeviceId>idevice-1779210102379-9p480rz9o</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Gemini_Generated_Image_6t8gx76t8gx76t8g.png" width="1408" height="768" alt="" /><br /></p>
+<p><span style="background-color: #fbeeb8;">Centro de interés</span></p>
+<p>Los animales de la granja</p>
+<p>Este proyecto surge del interés de los niños por conocer los animales, sus características, dónde viven, qué comen y cómo ayudan a las personas. A través de actividades lúdicas y manipulativas, descubrirán la vida en la granja y desarrollarán el respeto y cuidado hacia los animales.</p>
+<p><span style="background-color: #fbeeb8;">Temporalización</span><br />Duración: 3-4 semanas (adaptable según la programación del centro).</p>
+<p>Ejemplo:</p>
+<p>Semana 1: Conocemos la granja y sus animales.<br />Semana 2: Características, alimentación y cuidados.<br />Semana 3: Productos que obtenemos de los animales y profesiones relacionadas con la granja.<br />Semana 4: Repaso, actividades finales y exposición de los aprendizajes.<br /></p>
+<p><span style="background-color: #fbeeb8;">¿Qué vamos a aprender?</span><br />Conocimiento del entorno<br />Identificar los principales animales de la granja.<br />Reconocer sus características físicas.<br />Diferenciar qué come cada animal.<br />Conocer dónde viven y cómo se cuidan.<br />Descubrir los productos que obtenemos de algunos animales (leche, huevos, lana, etc.).<br />Comunicación y representación<br />Ampliar vocabulario relacionado con la granja.<br />Escuchar y comprender cuentos, canciones y adivinanzas sobre animales.<br />Expresar ideas y experiencias relacionadas con el tema.<br />Realizar dibujos, murales y trabajos plásticos.<br />Crecimiento en armonía<br />Desarrollar hábitos de respeto y cuidado hacia los animales.<br />Fomentar la curiosidad y la observación.<br />Trabajar la cooperación mediante actividades grupales.<br />Mejorar la autonomía en las tareas propuestas.<br /></p>
+<p><span style="background-color: #fbeeb8;">Producto final</span><br />Realización de una maqueta o mural de una granja y exposición oral sencilla donde los niños expliquen los animales que han aprendido a conocer.</p>
+<p><span style="background-color: #fbeeb8;">Pregunta motivadora</span><br />¿Cómo viven los animales de la granja y qué nos aportan?      </p>
+<p>Esto suele quedar muy bien en una presentación o defensa de una situación de aprendizaje para Infantil de 5 años.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779210102379-9p480rz9o","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Gemini_Generated_Image_6t8gx76t8gx76t8g.png\" width=\"1408\" height=\"768\" alt=\"\" /><br /></p>\n<p><span style=\"background-color: #fbeeb8;\">Centro de interés</span></p>\n<p>Los animales de la granja</p>\n<p>Este proyecto surge del interés de los niños por conocer los animales, sus características, dónde viven, qué comen y cómo ayudan a las personas. A través de actividades lúdicas y manipulativas, descubrirán la vida en la granja y desarrollarán el respeto y cuidado hacia los animales.</p>\n<p><span style=\"background-color: #fbeeb8;\">Temporalización</span><br />Duración: 3-4 semanas (adaptable según la programación del centro).</p>\n<p>Ejemplo:</p>\n<p>Semana 1: Conocemos la granja y sus animales.<br />Semana 2: Características, alimentación y cuidados.<br />Semana 3: Productos que obtenemos de los animales y profesiones relacionadas con la granja.<br />Semana 4: Repaso, actividades finales y exposición de los aprendizajes.<br /></p>\n<p><span style=\"background-color: #fbeeb8;\">¿Qué vamos a aprender?</span><br />Conocimiento del entorno<br />Identificar los principales animales de la granja.<br />Reconocer sus características físicas.<br />Diferenciar qué come cada animal.<br />Conocer dónde viven y cómo se cuidan.<br />Descubrir los productos que obtenemos de algunos animales (leche, huevos, lana, etc.).<br />Comunicación y representación<br />Ampliar vocabulario relacionado con la granja.<br />Escuchar y comprender cuentos, canciones y adivinanzas sobre animales.<br />Expresar ideas y experiencias relacionadas con el tema.<br />Realizar dibujos, murales y trabajos plásticos.<br />Crecimiento en armonía<br />Desarrollar hábitos de respeto y cuidado hacia los animales.<br />Fomentar la curiosidad y la observación.<br />Trabajar la cooperación mediante actividades grupales.<br />Mejorar la autonomía en las tareas propuestas.<br /></p>\n<p><span style=\"background-color: #fbeeb8;\">Producto final</span><br />Realización de una maqueta o mural de una granja y exposición oral sencilla donde los niños expliquen los animales que han aprendido a conocer.</p>\n<p><span style=\"background-color: #fbeeb8;\">Pregunta motivadora</span><br />¿Cómo viven los animales de la granja y qué nos aportan?      </p>\n<p>Esto suele quedar muy bien en una presentación o defensa de una situación de aprendizaje para Infantil de 5 años.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq8bj1bh-ibtyfbwrt</odePageId>
+  <odeParentPageId>page-mq8bj1bg-l28scts3d</odeParentPageId>
+  <pageName>¿Por qué esta porpuesta?</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Por qué esta porpuesta?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿Por qué esta porpuesta?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq8bj1bh-ibtyfbwrt</odePageId>
+      <odeBlockId>block-1779211024996-3c97hxn3o</odeBlockId>
+      <blockName>OBJETIVO</blockName>
+      <iconName>explore</iconName>
+      <odePagStructureOrder>0</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq8bj1bh-ibtyfbwrt</odePageId>
+          <odeBlockId>block-1779211024996-3c97hxn3o</odeBlockId>
+          <odeIdeviceId>idevice-1779211024994-xk7v0crag</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="background-color: #fbeeb8;">¿Por qué hemos creado este proyecto?</span><br /></p>
+<p>La presente situación de aprendizaje, centrada en el conocimiento de los animales de la granja, se plantea como una propuesta motivadora y significativa para el alumnado de 5 años, ya que parte de un tema cercano a sus intereses y experiencias. A través de ella, los niños y niñas tendrán la oportunidad de descubrir las características de los animales, sus necesidades básicas, el entorno en el que viven y la importancia que tienen para las personas.</p>
+<p>Esta propuesta favorece un aprendizaje globalizado, permitiendo trabajar de manera integrada las diferentes áreas de Educación Infantil: el desarrollo de la comunicación y el lenguaje, el conocimiento y exploración del entorno, y el crecimiento en armonía. Asimismo, fomenta la observación, la investigación, el juego, la experimentación y el trabajo cooperativo como estrategias fundamentales para la construcción de aprendizajes significativos.</p>
+<p>Además, contribuye al desarrollo de valores como el respeto, la empatía, la responsabilidad y el cuidado de los seres vivos, promoviendo actitudes de protección hacia los animales y el medio natural. Del mismo modo, acerca al alumnado al conocimiento del mundo rural y a la importancia de las labores que se desarrollan en una granja.</p>
+<p>Por todo ello, esta situación de aprendizaje resulta adecuada para favorecer el desarrollo integral del alumnado, respetando sus ritmos de aprendizaje y dando respuesta a los principios metodológicos propios de la etapa de Educación Infantil.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779211024994-xk7v0crag","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"background-color: #fbeeb8;\">¿Por qué hemos creado este proyecto?</span><br /></p>\n<p>La presente situación de aprendizaje, centrada en el conocimiento de los animales de la granja, se plantea como una propuesta motivadora y significativa para el alumnado de 5 años, ya que parte de un tema cercano a sus intereses y experiencias. A través de ella, los niños y niñas tendrán la oportunidad de descubrir las características de los animales, sus necesidades básicas, el entorno en el que viven y la importancia que tienen para las personas.</p>\n<p>Esta propuesta favorece un aprendizaje globalizado, permitiendo trabajar de manera integrada las diferentes áreas de Educación Infantil: el desarrollo de la comunicación y el lenguaje, el conocimiento y exploración del entorno, y el crecimiento en armonía. Asimismo, fomenta la observación, la investigación, el juego, la experimentación y el trabajo cooperativo como estrategias fundamentales para la construcción de aprendizajes significativos.</p>\n<p>Además, contribuye al desarrollo de valores como el respeto, la empatía, la responsabilidad y el cuidado de los seres vivos, promoviendo actitudes de protección hacia los animales y el medio natural. Del mismo modo, acerca al alumnado al conocimiento del mundo rural y a la importancia de las labores que se desarrollan en una granja.</p>\n<p>Por todo ello, esta situación de aprendizaje resulta adecuada para favorecer el desarrollo integral del alumnado, respetando sus ritmos de aprendizaje y dando respuesta a los principios metodológicos propios de la etapa de Educación Infantil.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq8bj1bh-fn88duoap</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿QUÉ VAMOS A APRENDER?</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿QUÉ VAMOS A APRENDER?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿QUÉ VAMOS A APRENDER?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq8bj1bh-fn88duoap</odePageId>
+      <odeBlockId>block-1779211199075-dqdlhwwvx</odeBlockId>
+      <blockName>¿ESTAMOS LISTOS?</blockName>
+      <iconName>piece</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq8bj1bh-fn88duoap</odePageId>
+          <odeBlockId>block-1779211199075-dqdlhwwvx</odeBlockId>
+          <odeIdeviceId>idevice-1779211199074-zogffiwff</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="font-size: 24pt; font-family: impact, sans-serif;">En esta aventura aprenderemos a…</span></p>
+<p>Identificar los principales animales de la granja (vaca, cerdo, gallina, oveja, caballo, pato, entre otros).<br />Conocer las características físicas de cada animal.<br />Diferenciar los sonidos que emiten.<br />Descubrir qué comen y cuáles son sus necesidades básicas.<br />Reconocer dónde viven y cómo debemos cuidarlos.<br />Identificar los productos que obtenemos de algunos animales, como la leche, los huevos o la lana.<br />Ampliar el vocabulario relacionado con la granja y el mundo rural.<br />Escuchar, comprender y expresar información sobre los animales mediante cuentos, canciones, adivinanzas y conversaciones.<br />Desarrollar habilidades de observación, clasificación y comparación.<br />Realizar producciones artísticas relacionadas con la temática.<br />Trabajar de forma cooperativa respetando a los compañeros.<br />Fomentar valores de respeto, cuidado y protección hacia los animales y el medio ambiente.<br />Al finalizar el proyecto, el alumnado será capaz de reconocer los animales de la granja, comprender su importancia en nuestra vida cotidiana y mostrar actitudes de respeto y cuidado hacia los seres vivos.</p>
+<p><img src="{{context_path}}/content/resources/Gemini_Generated_Image_navip9navip9navi.png" width="1408" height="768" alt="" /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779211199074-zogffiwff","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"font-size: 24pt; font-family: impact, sans-serif;\">En esta aventura aprenderemos a…</span></p>\n<p>Identificar los principales animales de la granja (vaca, cerdo, gallina, oveja, caballo, pato, entre otros).<br />Conocer las características físicas de cada animal.<br />Diferenciar los sonidos que emiten.<br />Descubrir qué comen y cuáles son sus necesidades básicas.<br />Reconocer dónde viven y cómo debemos cuidarlos.<br />Identificar los productos que obtenemos de algunos animales, como la leche, los huevos o la lana.<br />Ampliar el vocabulario relacionado con la granja y el mundo rural.<br />Escuchar, comprender y expresar información sobre los animales mediante cuentos, canciones, adivinanzas y conversaciones.<br />Desarrollar habilidades de observación, clasificación y comparación.<br />Realizar producciones artísticas relacionadas con la temática.<br />Trabajar de forma cooperativa respetando a los compañeros.<br />Fomentar valores de respeto, cuidado y protección hacia los animales y el medio ambiente.<br />Al finalizar el proyecto, el alumnado será capaz de reconocer los animales de la granja, comprender su importancia en nuestra vida cotidiana y mostrar actitudes de respeto y cuidado hacia los seres vivos.</p>\n<p><img src=\"{{context_path}}/content/resources/Gemini_Generated_Image_navip9navip9navi.png\" width=\"1408\" height=\"768\" alt=\"\" /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq8bj1bi-k5ooffzo3</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>PRODUCTO FINAL</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>PRODUCTO FINAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq8bj1bi-k5ooffzo3</odePageId>
+      <odeBlockId>block-1779211622857-sp5lp8d2t</odeBlockId>
+      <blockName>NUESTRO PRODUCTO FINAL</blockName>
+      <iconName>math</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq8bj1bi-k5ooffzo3</odePageId>
+          <odeBlockId>block-1779211622857-sp5lp8d2t</odeBlockId>
+          <odeIdeviceId>idevice-1779211622854-n4s9qjs8t</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/Gemini_Generated_Image_4tynv94tynv94tyn.png" width="1408" height="768" alt="" /></p>
+<p><span style="color: #e03e2d;"><strong>Producto final</strong></span><br />Como producto final del proyecto, el alumnado elaborará un gran mural colaborativo de la granja, en el que representará los diferentes animales trabajados, sus hábitats, su alimentación y los productos que obtenemos de algunos de ellos.</p>
+<p>Para su realización, los niños y niñas participarán activamente aportando dibujos, fotografías, recortes, fichas informativas y producciones plásticas elaboradas durante el desarrollo del proyecto. Cada alumno contribuirá con sus propios aprendizajes, convirtiendo el mural en una muestra colectiva del trabajo realizado en el aula.</p>
+<p>Una vez finalizado, el mural será expuesto en un espacio común del centro y los alumnos tendrán la oportunidad de explicarlo a sus compañeros y familias, favoreciendo la expresión oral, la autoestima y el sentimiento de pertenencia al grupo.</p>
+<p>Este producto final permitirá integrar y visibilizar todos los conocimientos adquiridos sobre los animales de la granja, fomentando la creatividad, el trabajo cooperativo y el aprendizaje significativo.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779211622854-n4s9qjs8t","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/Gemini_Generated_Image_4tynv94tynv94tyn.png\" width=\"1408\" height=\"768\" alt=\"\" /></p>\n<p><span style=\"color: #e03e2d;\"><strong>Producto final</strong></span><br />Como producto final del proyecto, el alumnado elaborará un gran mural colaborativo de la granja, en el que representará los diferentes animales trabajados, sus hábitats, su alimentación y los productos que obtenemos de algunos de ellos.</p>\n<p>Para su realización, los niños y niñas participarán activamente aportando dibujos, fotografías, recortes, fichas informativas y producciones plásticas elaboradas durante el desarrollo del proyecto. Cada alumno contribuirá con sus propios aprendizajes, convirtiendo el mural en una muestra colectiva del trabajo realizado en el aula.</p>\n<p>Una vez finalizado, el mural será expuesto en un espacio común del centro y los alumnos tendrán la oportunidad de explicarlo a sus compañeros y familias, favoreciendo la expresión oral, la autoestima y el sentimiento de pertenencia al grupo.</p>\n<p>Este producto final permitirá integrar y visibilizar todos los conocimientos adquiridos sobre los animales de la granja, fomentando la creatividad, el trabajo cooperativo y el aprendizaje significativo.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq8bj1bj-5zxef4zf1</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>USAMOS LA TECNOLOGÍA DE FORMA SEGURA</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>USAMOS LA TECNOLOGÍA DE FORMA SEGURA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>USAMOS LA TECNOLOGÍA DE FORMA SEGURA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq8bj1bj-5zxef4zf1</odePageId>
+      <odeBlockId>block-1779212043300-jeeopk2ud</odeBlockId>
+      <blockName>NORMAS PARA UTILIZAR LAS TIC</blockName>
+      <iconName>think</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq8bj1bj-5zxef4zf1</odePageId>
+          <odeBlockId>block-1779212043300-jeeopk2ud</odeBlockId>
+          <odeIdeviceId>idevice-1779212043298-6pztat129</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><img src="{{context_path}}/content/resources/actividad 2.3.pdf" alt="" /><img src="{{context_path}}/content/resources/Captura de pantalla 2026-06-10 175324.png" width="862" height="902" alt="" /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779212043298-6pztat129","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><img src=\"{{context_path}}/content/resources/actividad 2.3.pdf\" alt=\"\" /><img src=\"{{context_path}}/content/resources/Captura de pantalla 2026-06-10 175324.png\" width=\"862\" height=\"902\" alt=\"\" /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq8bj1bj-re6wsvndg</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>RECURSOS</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>RECURSOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>RECURSOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value>RECURSOS</value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq8bj1bj-re6wsvndg</odePageId>
+      <odeBlockId>block-1779212242128-aabdppgnf</odeBlockId>
+      <blockName>La mochila digital</blockName>
+      <iconName>file</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq8bj1bj-re6wsvndg</odePageId>
+          <odeBlockId>block-1779212242128-aabdppgnf</odeBlockId>
+          <odeIdeviceId>idevice-1779212242126-cxce6nx5a</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><strong><span style="font-size: 24pt;">En este espacio encontraremos recursos para con los discentes</span></strong><br />Aquí podremos:<br />✅ aprender<br />✅ practicar<br />✅ jugar<br />✅ resolver retos<br />✅ trabajar en equipo</p>
+<p><a href="https://wakelet.com/wake/OBgowU0cNrS9XAUzhMeDl" title="">RECURSOS</a><br /><span style="background-color: #fbeeb8;"></span></p>
+<p><span style="background-color: #fbeeb8;">Muchos de estos recursos serán utilizados de forma cooperativa y guiada por el MAESTRO.</span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779212242126-cxce6nx5a","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><strong><span style=\"font-size: 24pt;\">En este espacio encontraremos recursos para con los discentes</span></strong><br />Aquí podremos:<br />✅ aprender<br />✅ practicar<br />✅ jugar<br />✅ resolver retos<br />✅ trabajar en equipo</p>\n<p><a href=\"https://wakelet.com/wake/OBgowU0cNrS9XAUzhMeDl\" title=\"\">RECURSOS</a><br /><span style=\"background-color: #fbeeb8;\"></span></p>\n<p><span style=\"background-color: #fbeeb8;\">Muchos de estos recursos serán utilizados de forma cooperativa y guiada por el MAESTRO.</span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq8bj1bk-r3xvmoijp</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>RECURSOS PARA LOS MAESTROS</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>RECURSOS PARA LOS MAESTROS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>RECURSOS PARA LOS MAESTROS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq8bj1bk-r3xvmoijp</odePageId>
+      <odeBlockId>block-1779212694162-mzppyh6i5</odeBlockId>
+      <blockName>Espacio para el profesorado</blockName>
+      <iconName>present</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq8bj1bk-r3xvmoijp</odePageId>
+          <odeBlockId>block-1779212694162-mzppyh6i5</odeBlockId>
+          <odeIdeviceId>idevice-1779212694161-py33c83bk</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>En este apartado se recopilan herramientas y recursos digitales útiles para el desarrollo del proyecto y para facilitar la integración de metodologías activas y tecnologías digitales en el aula de Educación Infantil.</p>
+<p>Los recursos seleccionados han sido organizados teniendo en cuenta:<br />✅ la edad del alumnado<br />✅ la accesibilidad<br />✅ la facilidad de uso<br />✅ el contexto real del aula<br />✅ la competencia digital inicial del alumnado</p>
+<p><a href="https://www.symbaloo.com/shared/AAAAAWA_T9oAA41-5EoWew==" title="">RECURSOS</a></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779212694161-py33c83bk","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>En este apartado se recopilan herramientas y recursos digitales útiles para el desarrollo del proyecto y para facilitar la integración de metodologías activas y tecnologías digitales en el aula de Educación Infantil.</p>\n<p>Los recursos seleccionados han sido organizados teniendo en cuenta:<br />✅ la edad del alumnado<br />✅ la accesibilidad<br />✅ la facilidad de uso<br />✅ el contexto real del aula<br />✅ la competencia digital inicial del alumnado</p>\n<p><a href=\"https://www.symbaloo.com/shared/AAAAAWA_T9oAA41-5EoWew==\" title=\"\">RECURSOS</a></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq8bj1bk-7fhlurvtx</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>NUESTRA LÍNEA TEMPORAL</pageName>
+  <odeNavStructureOrder>7</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>NUESTRA LÍNEA TEMPORAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>NUESTRA LÍNEA TEMPORAL</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq8bj1bk-7fhlurvtx</odePageId>
+      <odeBlockId>block-1779212802346-0obl5j93v</odeBlockId>
+      <blockName>Nuestra aventura paso a paso</blockName>
+      <iconName>sport</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq8bj1bk-7fhlurvtx</odePageId>
+          <odeBlockId>block-1779212802346-0obl5j93v</odeBlockId>
+          <odeIdeviceId>idevice-1779212802345-tm791me19</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Así será nuestro viaje como auténticos granjeros.<br />A lo largo de las diferentes sesiones realizaremos retos, juegos y actividades cooperativas para convertirnos en auténticos exploradores digitales.</p>
+<p>En esta línea temporal podemos ver:<br />✅ las tareas<br />✅ los agrupamientos<br />✅ los espacios<br />✅ las herramientas digitales<br />✅ los recursos utilizados</p>
+<p><img src="{{context_path}}/content/resources/SdA “LOS ANIMALES DE LA GRANJA” (5 AÑOS) (1).jpg" width="1414" height="2000" alt="" /><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779212802345-tm791me19","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Así será nuestro viaje como auténticos granjeros.<br />A lo largo de las diferentes sesiones realizaremos retos, juegos y actividades cooperativas para convertirnos en auténticos exploradores digitales.</p>\n<p>En esta línea temporal podemos ver:<br />✅ las tareas<br />✅ los agrupamientos<br />✅ los espacios<br />✅ las herramientas digitales<br />✅ los recursos utilizados</p>\n<p><img src=\"{{context_path}}/content/resources/SdA “LOS ANIMALES DE LA GRANJA” (5 AÑOS) (1).jpg\" width=\"1414\" height=\"2000\" alt=\"\" /><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq8bj1bl-50fc9tkib</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>ACTIVIDADES Y TAREAS</pageName>
+  <odeNavStructureOrder>8</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ACTIVIDADES Y TAREAS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>ACTIVIDADES Y TAREAS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq8bj1bl-50fc9tkib</odePageId>
+      <odeBlockId>block-1779213041681-8p5skyz3i</odeBlockId>
+      <blockName>Actividades y tareas de nuestro proyecto</blockName>
+      <iconName>guide</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq8bj1bl-50fc9tkib</odePageId>
+          <odeBlockId>block-1779213041681-8p5skyz3i</odeBlockId>
+          <odeIdeviceId>idevice-1779213041680-0mfpcenf7</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="font-size: 36pt; color: #e03e2d;">¿Qué actividades realizaremos?</span><br />Durante nuestro proyecto realizaremos diferentes tareas y retos que nos ayudarán a aprender jugando, cooperando y utilizando la tecnología de forma responsable.</p>
+<p> <img src="{{context_path}}/content/resources/SdA “LOS ANIMALES DE LA GRANJA” (5 AÑOS) (1).jpg" width="1414" height="2000" alt="" /></p>
+<p><br /><span style="background-color: #fbeeb8;">Tecnología y aprendizaje</span><br />Las herramientas digitales se utilizarán de forma:<br /></p>
+<p style="text-align: center;">✅ guiada<br />✅ segura<br />✅ cooperativa<br />✅ adaptada al nivel del alumnado</p>
+<p>Debido a la disponibilidad limitada de dispositivos, muchas actividades se desarrollarán mediante turnos organizados y dinámicas cooperativas.</p>
+<p> <br /><span style="background-color: #fbeeb8;">Aprendemos juntos</span><br />El trabajo cooperativo será fundamental durante todo el proyecto para:</p>
+<p style="text-align: center;">ayudarnos<br />resolver problemas<br />compartir ideas<br />respetar turnos y normas</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779213041680-0mfpcenf7","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"font-size: 36pt; color: #e03e2d;\">¿Qué actividades realizaremos?</span><br />Durante nuestro proyecto realizaremos diferentes tareas y retos que nos ayudarán a aprender jugando, cooperando y utilizando la tecnología de forma responsable.</p>\n<p> <img src=\"{{context_path}}/content/resources/SdA “LOS ANIMALES DE LA GRANJA” (5 AÑOS) (1).jpg\" width=\"1414\" height=\"2000\" alt=\"\" /></p>\n<p><br /><span style=\"background-color: #fbeeb8;\">Tecnología y aprendizaje</span><br />Las herramientas digitales se utilizarán de forma:<br /></p>\n<p style=\"text-align: center;\">✅ guiada<br />✅ segura<br />✅ cooperativa<br />✅ adaptada al nivel del alumnado</p>\n<p>Debido a la disponibilidad limitada de dispositivos, muchas actividades se desarrollarán mediante turnos organizados y dinámicas cooperativas.</p>\n<p> <br /><span style=\"background-color: #fbeeb8;\">Aprendemos juntos</span><br />El trabajo cooperativo será fundamental durante todo el proyecto para:</p>\n<p style=\"text-align: center;\">ayudarnos<br />resolver problemas<br />compartir ideas<br />respetar turnos y normas</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq8bj1bl-rz3f8av44</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>¿CÓMO NOS EVALUAMOS?</pageName>
+  <odeNavStructureOrder>9</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿CÓMO NOS EVALUAMOS?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>¿CÓMO NOS EVALUAMOS?</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq8bj1bl-rz3f8av44</odePageId>
+      <odeBlockId>block-1779213312996-3n3sepmiw</odeBlockId>
+      <blockName>Evaluación</blockName>
+      <iconName>pieces</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq8bj1bl-rz3f8av44</odePageId>
+          <odeBlockId>block-1779213312996-3n3sepmiw</odeBlockId>
+          <odeIdeviceId>idevice-1779213312992-5vkaaj8vx</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="font-size: 18pt; color: #e03e2d;">Evaluamos para aprender</span><br />Durante el proyecto utilizaremos diferentes formas de evaluación para conocer:<br />✅ cómo aprendemos<br />✅ cómo trabajamos en equipo<br />✅ cómo resolvemos problemas<br />✅ cómo usamos la tecnología</p>
+<p>La evaluación nos ayudará a mejorar poco a poco y a seguir avanzando en nuestra aventura matemática.</p>
+<p> <br /><span style="background-color: #bfedd2; font-size: 24pt;">OBSERVACIÓN DEL MAESTRO</span><br />Rúbrica de observación<br /></p>
+<p> <img src="{{context_path}}/content/resources/Rúbrica Resolución de problemas Doodle Turquesa y Amarillo.jpg" width="1536" height="1086" alt="" /><br /></p>
+<p> <br /><span style="background-color: #bfedd2; font-size: 24pt;">AUTOEVALUACIÓN</span><br />Diana de autoevaluación<br /></p>
+<p><img src="{{context_path}}/content/resources/Ficha de trabajo de diana de evaluación del trabajo cooperativo minimalista turquesa y naranja.jpg" width="1414" height="2000" alt="" /><br /></p>
+<p><br /><span style="font-size: 24pt; background-color: #bfedd2;">FEEDBACK Y MEJORA</span><br />Aprendemos de nuestros errores<br />La evaluación servirá para:</p>
+<p style="text-align: center;">mejorar<br />detectar dificultades<br />adaptar actividades<br />ayudar al alumnado<br />reforzar aprendizajes<br /></p>
+<p style="text-align: left;">Además, el trabajo cooperativo permitirá que el alumnado aprenda también a través de la ayuda entre iguales.</p>
+<p> <br /><span style="font-size: 24pt; background-color: #bfedd2;">TECNOLOGÍA Y EVALUACIÓN</span><br />Evaluamos también el uso responsable de la tecnología<br /></p>
+<p style="text-align: center;">Durante el proyecto se observará:<br />✔ el respeto de normas digitales<br />✔ el cuidado de los equipos electrónicos<br />✔ el respeto de turnos<br />✔ la actitud ante posibles problemas técnicos</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779213312992-5vkaaj8vx","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"font-size: 18pt; color: #e03e2d;\">Evaluamos para aprender</span><br />Durante el proyecto utilizaremos diferentes formas de evaluación para conocer:<br />✅ cómo aprendemos<br />✅ cómo trabajamos en equipo<br />✅ cómo resolvemos problemas<br />✅ cómo usamos la tecnología</p>\n<p>La evaluación nos ayudará a mejorar poco a poco y a seguir avanzando en nuestra aventura matemática.</p>\n<p> <br /><span style=\"background-color: #bfedd2; font-size: 24pt;\">OBSERVACIÓN DEL MAESTRO</span><br />Rúbrica de observación<br /></p>\n<p> <img src=\"{{context_path}}/content/resources/Rúbrica Resolución de problemas Doodle Turquesa y Amarillo.jpg\" width=\"1536\" height=\"1086\" alt=\"\" /><br /></p>\n<p> <br /><span style=\"background-color: #bfedd2; font-size: 24pt;\">AUTOEVALUACIÓN</span><br />Diana de autoevaluación<br /></p>\n<p><img src=\"{{context_path}}/content/resources/Ficha de trabajo de diana de evaluación del trabajo cooperativo minimalista turquesa y naranja.jpg\" width=\"1414\" height=\"2000\" alt=\"\" /><br /></p>\n<p><br /><span style=\"font-size: 24pt; background-color: #bfedd2;\">FEEDBACK Y MEJORA</span><br />Aprendemos de nuestros errores<br />La evaluación servirá para:</p>\n<p style=\"text-align: center;\">mejorar<br />detectar dificultades<br />adaptar actividades<br />ayudar al alumnado<br />reforzar aprendizajes<br /></p>\n<p style=\"text-align: left;\">Además, el trabajo cooperativo permitirá que el alumnado aprenda también a través de la ayuda entre iguales.</p>\n<p> <br /><span style=\"font-size: 24pt; background-color: #bfedd2;\">TECNOLOGÍA Y EVALUACIÓN</span><br />Evaluamos también el uso responsable de la tecnología<br /></p>\n<p style=\"text-align: center;\">Durante el proyecto se observará:<br />✔ el respeto de normas digitales<br />✔ el cuidado de los equipos electrónicos<br />✔ el respeto de turnos<br />✔ la actitud ante posibles problemas técnicos</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq8bj1bm-a0ai7w404</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>GUÍA DIDÁCTICA</pageName>
+  <odeNavStructureOrder>10</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>GUÍA DIDÁCTICA</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq8bj1bm-a0ai7w404</odePageId>
+      <odeBlockId>block-1779213662150-xzpz5b6n1</odeBlockId>
+      <blockName>Información</blockName>
+      <iconName>interactive</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq8bj1bm-a0ai7w404</odePageId>
+          <odeBlockId>block-1779213662150-xzpz5b6n1</odeBlockId>
+          <odeIdeviceId>idevice-1779213662149-y3hbz8h6u</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Información para el profesorado<br />Esta guía didáctica recoge los principales elementos pedagógicos y organizativos del proyecto “Animales de la granja”.</p>
+<p>Su finalidad es facilitar la aplicación práctica de la propuesta en el aula, adaptándola a las características y necesidades reales del alumnado de 5 años de Educación Infantil.</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779213662149-y3hbz8h6u","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Información para el profesorado<br />Esta guía didáctica recoge los principales elementos pedagógicos y organizativos del proyecto “Animales de la granja”.</p>\n<p>Su finalidad es facilitar la aplicación práctica de la propuesta en el aula, adaptándola a las características y necesidades reales del alumnado de 5 años de Educación Infantil.</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq8bj1bn-uav0ootv8</odePageId>
+  <odeParentPageId>page-mq8bj1bm-a0ai7w404</odeParentPageId>
+  <pageName>Contextualización</pageName>
+  <odeNavStructureOrder>0</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Contextualización</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Contextualización</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq8bj1bn-uav0ootv8</odePageId>
+      <odeBlockId>block-1779213714801-z7fw20g7m</odeBlockId>
+      <blockName>Contexto del aula</blockName>
+      <iconName>history</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq8bj1bn-uav0ootv8</odePageId>
+          <odeBlockId>block-1779213714801-z7fw20g7m</odeBlockId>
+          <odeIdeviceId>idevice-1779213714800-op95xpdnf</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><br />El proyecto está diseñado para un grupo de 5 años de Educación Infantil con un nivel inicial de competencia digital y con disponibilidad limitada de recursos tecnológicos.</p>
+<p>La propuesta prioriza:<br />✅ el aprendizaje cooperativo<br />✅ la participación activa<br />✅ la inclusión<br />✅ el uso responsable de la tecnología</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779213714800-op95xpdnf","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><br />El proyecto está diseñado para un grupo de 5 años de Educación Infantil con un nivel inicial de competencia digital y con disponibilidad limitada de recursos tecnológicos.</p>\n<p>La propuesta prioriza:<br />✅ el aprendizaje cooperativo<br />✅ la participación activa<br />✅ la inclusión<br />✅ el uso responsable de la tecnología</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq8bj1bn-sitaoajcj</odePageId>
+  <odeParentPageId>page-mq8bj1bm-a0ai7w404</odeParentPageId>
+  <pageName>Metodología</pageName>
+  <odeNavStructureOrder>1</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodología</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Metodología</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq8bj1bn-sitaoajcj</odePageId>
+      <odeBlockId>block-1779213794495-u7vkpnvhm</odeBlockId>
+      <blockName>Metodologías utilizadas</blockName>
+      <iconName>collaborative</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq8bj1bn-sitaoajcj</odePageId>
+          <odeBlockId>block-1779213794495-u7vkpnvhm</odeBlockId>
+          <odeIdeviceId>idevice-1779213794495-9fkjg3zub</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Durante el proyecto se emplearán:</p>
+<p>aprendizaje cooperativo<br />gamificación<br />resolución de problemas<br />uso guiado de herramientas digitales<br />dinámicas activas y manipulativas<br />La organización será flexible para adaptarse a:</p>
+<p>ritmos de aprendizaje<br />dificultades técnicas<br />necesidades del alumnado</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779213794495-9fkjg3zub","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Durante el proyecto se emplearán:</p>\n<p>aprendizaje cooperativo<br />gamificación<br />resolución de problemas<br />uso guiado de herramientas digitales<br />dinámicas activas y manipulativas<br />La organización será flexible para adaptarse a:</p>\n<p>ritmos de aprendizaje<br />dificultades técnicas<br />necesidades del alumnado</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq8bj1bp-t1h7ka66y</odePageId>
+  <odeParentPageId>page-mq8bj1bm-a0ai7w404</odeParentPageId>
+  <pageName>Relación tareas-criterios de evaluación</pageName>
+  <odeNavStructureOrder>2</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Relación tareas-criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Relación tareas-criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq8bj1bp-t1h7ka66y</odePageId>
+      <odeBlockId>block-1779213927761-z2qpfhokj</odeBlockId>
+      <blockName>Tareas-criterios de evaluación</blockName>
+      <iconName>download</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq8bj1bp-t1h7ka66y</odePageId>
+          <odeBlockId>block-1779213927761-z2qpfhokj</odeBlockId>
+          <odeIdeviceId>idevice-1779213927759-1zmq3e8dm</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><a href="https://docs.google.com/document/d/1bMfRUjCpntR3_2QffmMRd--Fc1EslFUpLH3lDxckEl0/edit?tab=t.0#heading=h.v3kpl8zcktok" title="">Relacionamos tareas con criterios de evaluación</a></p>
+<p><br /></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779213927759-1zmq3e8dm","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><a href=\"https://docs.google.com/document/d/1bMfRUjCpntR3_2QffmMRd--Fc1EslFUpLH3lDxckEl0/edit?tab=t.0#heading=h.v3kpl8zcktok\" title=\"\">Relacionamos tareas con criterios de evaluación</a></p>\n<p><br /></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq8bj1bp-nbcs4rwj9</odePageId>
+  <odeParentPageId>page-mq8bj1bm-a0ai7w404</odeParentPageId>
+  <pageName>Criterios de evaluación</pageName>
+  <odeNavStructureOrder>3</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Criterios de evaluación</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq8bj1bp-nbcs4rwj9</odePageId>
+      <odeBlockId>block-1779214044626-zd0ceqcz9</odeBlockId>
+      <blockName>Criterios trabajados</blockName>
+      <iconName>share</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq8bj1bp-nbcs4rwj9</odePageId>
+          <odeBlockId>block-1779214044626-zd0ceqcz9</odeBlockId>
+          <odeIdeviceId>idevice-1779214044625-2annhxwci</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p><span style="font-size: 24pt;"><strong>Descubrimiento y exploración del entorno — Orden de 30 de mayo de 2023 </strong></span><br /><span style="background-color: #fbeeb8;">D.E.E</span><br /></p>
+<p><span style="background-color: #fbeeb8;">1.1.</span></p>
+<p><span style="background-color: #fbeeb8;">1.5.</span></p>
+<p><span style="background-color: #fbeeb8;">3.1.</span></p>
+<p><span style="background-color: #fbeeb8;">3.2.</span></p>
+<p><span style="background-color: #fbeeb8;"></span></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779214044625-2annhxwci","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p><span style=\"font-size: 24pt;\"><strong>Descubrimiento y exploración del entorno — Orden de 30 de mayo de 2023 </strong></span><br /><span style=\"background-color: #fbeeb8;\">D.E.E</span><br /></p>\n<p><span style=\"background-color: #fbeeb8;\">1.1.</span></p>\n<p><span style=\"background-color: #fbeeb8;\">1.5.</span></p>\n<p><span style=\"background-color: #fbeeb8;\">3.1.</span></p>\n<p><span style=\"background-color: #fbeeb8;\">3.2.</span></p>\n<p><span style=\"background-color: #fbeeb8;\"></span></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq8bj1bp-2d7zm781q</odePageId>
+  <odeParentPageId>page-mq8bj1bm-a0ai7w404</odeParentPageId>
+  <pageName>Atención a la diversidad</pageName>
+  <odeNavStructureOrder>4</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atención a la diversidad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Atención a la diversidad</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq8bj1bp-2d7zm781q</odePageId>
+      <odeBlockId>block-1779214111402-j2qzehctc</odeBlockId>
+      <blockName>Medidas de atención a la diversidad</blockName>
+      <iconName>reflection</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq8bj1bp-2d7zm781q</odePageId>
+          <odeBlockId>block-1779214111402-j2qzehctc</odeBlockId>
+          <odeIdeviceId>idevice-1779214111401-194cdcyxd</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El proyecto sigue principios DUA mediante:<br />✅ apoyos visuales<br />✅ aprendizaje manipulativo<br />✅ trabajo cooperativo<br />✅ actividades multinivel<br />✅ uso guiado de tecnología<br />✅ flexibilidad organizativa</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779214111401-194cdcyxd","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El proyecto sigue principios DUA mediante:<br />✅ apoyos visuales<br />✅ aprendizaje manipulativo<br />✅ trabajo cooperativo<br />✅ actividades multinivel<br />✅ uso guiado de tecnología<br />✅ flexibilidad organizativa</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq8bj1bq-57a0s2lnq</odePageId>
+  <odeParentPageId>page-mq8bj1bm-a0ai7w404</odeParentPageId>
+  <pageName>Competencia Digital</pageName>
+  <odeNavStructureOrder>5</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Competencia Digital</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Competencia Digital</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq8bj1bq-57a0s2lnq</odePageId>
+      <odeBlockId>block-1779214146292-haf07n275</odeBlockId>
+      <blockName>Desarrollo de la competencia digital</blockName>
+      <iconName>draw</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq8bj1bq-57a0s2lnq</odePageId>
+          <odeBlockId>block-1779214146292-haf07n275</odeBlockId>
+          <odeIdeviceId>idevice-1779214146291-ferd6fp50</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>El alumnado aprenderá a:</p>
+<p>utilizar dispositivos digitales de forma segura<br />respetar normas básicas de uso<br />colaborar mediante herramientas digitales<br />resolver pequeños problemas técnicos con ayuda guiada</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779214146291-ferd6fp50","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>El alumnado aprenderá a:</p>\n<p>utilizar dispositivos digitales de forma segura<br />respetar normas básicas de uso<br />colaborar mediante herramientas digitales<br />resolver pequeños problemas técnicos con ayuda guiada</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq8bj1bq-96vgyhu7a</odePageId>
+  <odeParentPageId>page-mq8bj1bm-a0ai7w404</odeParentPageId>
+  <pageName>Observaciones y recomendaciones</pageName>
+  <odeNavStructureOrder>6</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Observaciones y recomendaciones</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>Observaciones y recomendaciones</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq8bj1bq-96vgyhu7a</odePageId>
+      <odeBlockId>block-1779214193141-13scc3e71</odeBlockId>
+      <blockName>Recomendaciones para su aplicación</blockName>
+      <iconName>suitcase</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq8bj1bq-96vgyhu7a</odePageId>
+          <odeBlockId>block-1779214193141-13scc3e71</odeBlockId>
+          <odeIdeviceId>idevice-1779214193140-x57mbsvnz</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Se recomienda:</p>
+<p>organizar turnos claros de uso de la tablet<br />combinar actividades digitales y manipulativas<br />utilizar agrupamientos flexibles<br />anticipar posibles problemas técnicos<br />fomentar la ayuda entre iguales</p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779214193140-x57mbsvnz","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Se recomienda:</p>\n<p>organizar turnos claros de uso de la tablet<br />combinar actividades digitales y manipulativas<br />utilizar agrupamientos flexibles<br />anticipar posibles problemas técnicos<br />fomentar la ayuda entre iguales</p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+<odeNavStructure>
+  <odePageId>page-mq8bj1br-w90e86lt9</odePageId>
+  <odeParentPageId></odeParentPageId>
+  <pageName>CRÉDITOS</pageName>
+  <odeNavStructureOrder>11</odeNavStructureOrder>
+  <odeNavStructureProperties>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>visibility</key>
+      <value>true</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>highlight</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>hidePageTitle</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>editableInPage</key>
+      <value>false</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titlePage</key>
+      <value>CRÉDITOS</value>
+    </odeNavStructureProperty>
+    <odeNavStructureProperty>
+      <key>titleNode</key>
+      <value></value>
+    </odeNavStructureProperty>
+  </odeNavStructureProperties>
+  <odePagStructures>
+    <odePagStructure>
+      <odePageId>page-mq8bj1br-w90e86lt9</odePageId>
+      <odeBlockId>block-1779214285329-yxxs4b2r0</odeBlockId>
+      <blockName>Créditos y autoría</blockName>
+      <iconName>roadmap</iconName>
+      <odePagStructureOrder>1</odePagStructureOrder>
+      <odePagStructureProperties>
+        <odePagStructureProperty>
+          <key>visibility</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>teacherOnly</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>allowToggle</key>
+          <value>true</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>minimized</key>
+          <value>false</value>
+        </odePagStructureProperty>
+        <odePagStructureProperty>
+          <key>cssClass</key>
+          <value></value>
+        </odePagStructureProperty>
+      </odePagStructureProperties>
+      <odeComponents>
+        <odeComponent>
+          <odePageId>page-mq8bj1br-w90e86lt9</odePageId>
+          <odeBlockId>block-1779214285329-yxxs4b2r0</odeBlockId>
+          <odeIdeviceId>idevice-1779214285328-unx1948pc</odeIdeviceId>
+          <odeIdeviceTypeName>text</odeIdeviceTypeName>
+          <htmlView><![CDATA[<div class="exe-text-template">
+    <p>Autoría<br />Proyecto elaborado por:</p>
+<p>María del Pilar Sánchez Fernández</p>
+<p>Dentro de la formación en Competencia Digital Docente B2.</p>
+<p> <br />Descripción del proyecto<br /></p>
+<p>Los animales de la granja</p>
+<p>Este proyecto surge del interés de los niños por conocer los animales, sus características, dónde viven, qué comen y cómo ayudan a las personas. A través de actividades lúdicas y manipulativas, descubrirán la vida en la granja y desarrollarán el respeto y cuidado hacia los animales.</p>
+<p> <br />Herramientas utilizadas<br /></p>
+<ul style="list-style-type: square;">
+<li>eXeLearning<br /></li>
+<li>Canva<br /></li>
+<li>Genially<br /></li>
+<li>Padlet<br /></li>
+<li>Symbaloo<br /></li>
+<li>Inteligencia artificial: ChatGPT y Gemini <br /></li>
+</ul>
+<p>Recursos e imágenes<br />Las imágenes utilizadas en este proyecto han sido creadas mediante herramientas de inteligencia artificial o proceden de recursos educativos de uso libre.<br /> <br />Licencia de uso<br />Este recurso se comparte bajo licencia:</p>
+<p>Creative Commons BY-NC-SA<br />Reconocimiento — No comercial — Compartir igual.</p>
+<p> <br title="" />Descarga del archivo editable<br /><a href="https://drive.google.com/drive/folders/1nO9MVXtIJ2Q0J6TEeKgsxapv2s20JCV6?usp=sharing" title="Archivo editable">https://drive.google.com/drive/folders/1nO9MVXtIJ2Q0J6TEeKgsxapv2s20JCV6?usp=sharing</a><br /></p>
+<p></p>
+</div>]]></htmlView>
+          <jsonProperties><![CDATA[{"ideviceId":"idevice-1779214285328-unx1948pc","textInfoDurationInput":"","textInfoDurationTextInput":"Duración","textInfoParticipantsInput":"","textInfoParticipantsTextInput":"Agrupamiento","textTextarea":"<p>Autoría<br />Proyecto elaborado por:</p>\n<p>María del Pilar Sánchez Fernández</p>\n<p>Dentro de la formación en Competencia Digital Docente B2.</p>\n<p> <br />Descripción del proyecto<br /></p>\n<p>Los animales de la granja</p>\n<p>Este proyecto surge del interés de los niños por conocer los animales, sus características, dónde viven, qué comen y cómo ayudan a las personas. A través de actividades lúdicas y manipulativas, descubrirán la vida en la granja y desarrollarán el respeto y cuidado hacia los animales.</p>\n<p> <br />Herramientas utilizadas<br /></p>\n<ul style=\"list-style-type: square;\">\n<li>eXeLearning<br /></li>\n<li>Canva<br /></li>\n<li>Genially<br /></li>\n<li>Padlet<br /></li>\n<li>Symbaloo<br /></li>\n<li>Inteligencia artificial: ChatGPT y Gemini <br /></li>\n</ul>\n<p>Recursos e imágenes<br />Las imágenes utilizadas en este proyecto han sido creadas mediante herramientas de inteligencia artificial o proceden de recursos educativos de uso libre.<br /> <br />Licencia de uso<br />Este recurso se comparte bajo licencia:</p>\n<p>Creative Commons BY-NC-SA<br />Reconocimiento — No comercial — Compartir igual.</p>\n<p> <br title=\"\" />Descarga del archivo editable<br /><a href=\"https://drive.google.com/drive/folders/1nO9MVXtIJ2Q0J6TEeKgsxapv2s20JCV6?usp=sharing\" title=\"Archivo editable\">https://drive.google.com/drive/folders/1nO9MVXtIJ2Q0J6TEeKgsxapv2s20JCV6?usp=sharing</a><br /></p>\n<p></p>","textFeedbackInput":"Mostrar retroalimentación","textFeedbackTextarea":""}]]></jsonProperties>
+          <odeComponentsOrder>0</odeComponentsOrder>
+          <odeComponentsProperties>
+            <odeComponentsProperty>
+              <key>visibility</key>
+              <value>true</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>teacherOnly</key>
+              <value>false</value>
+            </odeComponentsProperty>
+            <odeComponentsProperty>
+              <key>cssClass</key>
+              <value></value>
+            </odeComponentsProperty>
+          </odeComponentsProperties>
+        </odeComponent>
+      </odeComponents>
+    </odePagStructure>
+  </odePagStructures>
+</odeNavStructure>
+</odeNavStructures>
+</ode>
